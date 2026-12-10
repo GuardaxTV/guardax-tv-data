@@ -1,5 +1,5 @@
 {
- "tested": "2026-12-09 23:39 UTC",
+ "tested": "2026-12-10 23:49 UTC",
  "countries": {
   "AD": {
    "working": 1,
@@ -17,19 +17,19 @@
    "dead": 3
   },
   "AF": {
-   "working": 7,
+   "working": 6,
    "maybe": 0,
-   "dead": 9
+   "dead": 10
   },
   "US": {
-   "working": 1978,
+   "working": 1980,
    "maybe": 86,
-   "dead": 148
+   "dead": 146
   },
   "AG": {
-   "working": 0,
+   "working": 1,
    "maybe": 0,
-   "dead": 1
+   "dead": 0
   },
   "AL": {
    "working": 12,
@@ -47,9 +47,9 @@
    "dead": 0
   },
   "AR": {
-   "working": 133,
-   "maybe": 11,
-   "dead": 41
+   "working": 137,
+   "maybe": 10,
+   "dead": 38
   },
   "AT": {
    "working": 25,
@@ -57,24 +57,24 @@
    "dead": 6
   },
   "PT": {
-   "working": 35,
+   "working": 34,
    "maybe": 3,
-   "dead": 10
+   "dead": 11
   },
   "ES": {
-   "working": 260,
-   "maybe": 27,
-   "dead": 34
+   "working": 263,
+   "maybe": 26,
+   "dead": 22
   },
   "AU": {
-   "working": 47,
+   "working": 46,
    "maybe": 3,
-   "dead": 15
+   "dead": 16
   },
   "UK": {
-   "working": 285,
+   "working": 283,
    "maybe": 36,
-   "dead": 18
+   "dead": 20
   },
   "CA": {
    "working": 217,
@@ -82,9 +82,9 @@
    "dead": 25
   },
   "NL": {
-   "working": 125,
+   "working": 124,
    "maybe": 5,
-   "dead": 35
+   "dead": 36
   },
   "HK": {
    "working": 5,
@@ -92,9 +92,9 @@
    "dead": 7
   },
   "FR": {
-   "working": 234,
+   "working": 232,
    "maybe": 19,
-   "dead": 33
+   "dead": 32
   },
   "SG": {
    "working": 15,
@@ -107,19 +107,19 @@
    "dead": 2
   },
   "AZ": {
-   "working": 25,
-   "maybe": 3,
-   "dead": 11
+   "working": 23,
+   "maybe": 4,
+   "dead": 12
   },
   "BA": {
-   "working": 7,
+   "working": 6,
    "maybe": 2,
-   "dead": 8
+   "dead": 9
   },
   "IT": {
-   "working": 260,
-   "maybe": 12,
-   "dead": 73
+   "working": 263,
+   "maybe": 14,
+   "dead": 68
   },
   "BB": {
    "working": 1,
@@ -127,14 +127,14 @@
    "dead": 0
   },
   "BD": {
-   "working": 14,
+   "working": 13,
    "maybe": 2,
-   "dead": 11
+   "dead": 12
   },
   "BE": {
    "working": 23,
    "maybe": 9,
-   "dead": 7
+   "dead": 6
   },
   "BF": {
    "working": 4,
@@ -142,14 +142,14 @@
    "dead": 1
   },
   "BG": {
-   "working": 60,
+   "working": 58,
    "maybe": 2,
-   "dead": 3
+   "dead": 5
   },
   "UA": {
-   "working": 72,
-   "maybe": 24,
-   "dead": 37
+   "working": 70,
+   "maybe": 25,
+   "dead": 38
   },
   "BH": {
    "working": 5,
@@ -162,9 +162,9 @@
    "dead": 0
   },
   "BJ": {
-   "working": 9,
+   "working": 8,
    "maybe": 0,
-   "dead": 3
+   "dead": 4
   },
   "BN": {
    "working": 0,
@@ -172,9 +172,9 @@
    "dead": 0
   },
   "BO": {
-   "working": 76,
+   "working": 72,
    "maybe": 5,
-   "dead": 13
+   "dead": 17
   },
   "BQ": {
    "working": 4,
@@ -182,14 +182,14 @@
    "dead": 2
   },
   "BR": {
-   "working": 211,
-   "maybe": 17,
-   "dead": 71
+   "working": 207,
+   "maybe": 19,
+   "dead": 73
   },
   "PL": {
-   "working": 118,
-   "maybe": 7,
-   "dead": 14
+   "working": 112,
+   "maybe": 9,
+   "dead": 18
   },
   "BS": {
    "working": 3,
@@ -197,9 +197,9 @@
    "dead": 1
   },
   "BY": {
-   "working": 8,
+   "working": 13,
    "maybe": 0,
-   "dead": 6
+   "dead": 1
   },
   "BZ": {
    "working": 1,
@@ -212,9 +212,9 @@
    "dead": 15
   },
   "CG": {
-   "working": 3,
+   "working": 2,
    "maybe": 1,
-   "dead": 1
+   "dead": 2
   },
   "CH": {
    "working": 25,
@@ -222,39 +222,39 @@
    "dead": 3
   },
   "CI": {
-   "working": 7,
+   "working": 8,
    "maybe": 0,
-   "dead": 11
+   "dead": 10
   },
   "CL": {
-   "working": 174,
+   "working": 167,
    "maybe": 2,
-   "dead": 23
+   "dead": 30
   },
   "CM": {
-   "working": 14,
+   "working": 13,
    "maybe": 0,
-   "dead": 5
+   "dead": 6
   },
   "CN": {
-   "working": 151,
-   "maybe": 37,
-   "dead": 196
+   "working": 147,
+   "maybe": 34,
+   "dead": 203
   },
   "CO": {
-   "working": 94,
-   "maybe": 10,
-   "dead": 24
+   "working": 102,
+   "maybe": 14,
+   "dead": 25
   },
   "CR": {
-   "working": 51,
+   "working": 50,
    "maybe": 3,
-   "dead": 13
+   "dead": 14
   },
   "CU": {
-   "working": 4,
+   "working": 3,
    "maybe": 0,
-   "dead": 0
+   "dead": 1
   },
   "CV": {
    "working": 1,
@@ -267,9 +267,9 @@
    "dead": 1
   },
   "CY": {
-   "working": 10,
+   "working": 11,
    "maybe": 5,
-   "dead": 2
+   "dead": 1
   },
   "CZ": {
    "working": 64,
@@ -282,9 +282,9 @@
    "dead": 14
   },
   "DE": {
-   "working": 411,
+   "working": 412,
    "maybe": 21,
-   "dead": 28
+   "dead": 27
   },
   "DK": {
    "working": 106,
@@ -292,9 +292,9 @@
    "dead": 7
   },
   "DO": {
-   "working": 207,
+   "working": 206,
    "maybe": 8,
-   "dead": 30
+   "dead": 31
   },
   "DZ": {
    "working": 6,
@@ -307,9 +307,9 @@
    "dead": 2
   },
   "EC": {
-   "working": 63,
+   "working": 58,
    "maybe": 2,
-   "dead": 13
+   "dead": 18
   },
   "EE": {
    "working": 18,
@@ -317,9 +317,9 @@
    "dead": 3
   },
   "TR": {
-   "working": 129,
-   "maybe": 18,
-   "dead": 52
+   "working": 134,
+   "maybe": 28,
+   "dead": 38
   },
   "EH": {
    "working": 1,
@@ -342,9 +342,9 @@
    "dead": 2
   },
   "FI": {
-   "working": 25,
+   "working": 23,
    "maybe": 0,
-   "dead": 3
+   "dead": 5
   },
   "FO": {
    "working": 1,
@@ -357,9 +357,9 @@
    "dead": 3
   },
   "RU": {
-   "working": 320,
-   "maybe": 37,
-   "dead": 98
+   "working": 302,
+   "maybe": 51,
+   "dead": 89
   },
   "GF": {
    "working": 1,
@@ -372,14 +372,14 @@
    "dead": 6
   },
   "GM": {
-   "working": 0,
+   "working": 1,
    "maybe": 0,
-   "dead": 1
+   "dead": 0
   },
   "GN": {
-   "working": 5,
+   "working": 6,
    "maybe": 0,
-   "dead": 4
+   "dead": 3
   },
   "GP": {
    "working": 5,
@@ -397,9 +397,9 @@
    "dead": 5
   },
   "GT": {
-   "working": 33,
+   "working": 35,
    "maybe": 0,
-   "dead": 32
+   "dead": 30
   },
   "GU": {
    "working": 1,
@@ -412,9 +412,9 @@
    "dead": 1
   },
   "HN": {
-   "working": 53,
+   "working": 50,
    "maybe": 1,
-   "dead": 27
+   "dead": 30
   },
   "HR": {
    "working": 12,
@@ -422,9 +422,9 @@
    "dead": 7
   },
   "HT": {
-   "working": 6,
+   "working": 5,
    "maybe": 1,
-   "dead": 6
+   "dead": 7
   },
   "HU": {
    "working": 102,
@@ -432,14 +432,14 @@
    "dead": 26
   },
   "RS": {
-   "working": 30,
+   "working": 31,
    "maybe": 0,
-   "dead": 4
+   "dead": 3
   },
   "ID": {
-   "working": 63,
+   "working": 65,
    "maybe": 3,
-   "dead": 69
+   "dead": 67
   },
   "QA": {
    "working": 14,
@@ -452,29 +452,29 @@
    "dead": 0
   },
   "IL": {
-   "working": 39,
-   "maybe": 0,
+   "working": 38,
+   "maybe": 1,
    "dead": 1
   },
   "IN": {
-   "working": 697,
-   "maybe": 14,
-   "dead": 20
+   "working": 699,
+   "maybe": 13,
+   "dead": 19
   },
   "PE": {
-   "working": 152,
+   "working": 150,
    "maybe": 3,
-   "dead": 24
+   "dead": 26
   },
   "IQ": {
-   "working": 54,
+   "working": 51,
    "maybe": 0,
-   "dead": 6
+   "dead": 9
   },
   "IR": {
-   "working": 102,
+   "working": 100,
    "maybe": 3,
-   "dead": 16
+   "dead": 18
   },
   "SE": {
    "working": 86,
@@ -497,12 +497,12 @@
    "dead": 2
   },
   "JP": {
-   "working": 19,
+   "working": 18,
    "maybe": 0,
-   "dead": 0
+   "dead": 1
   },
   "KE": {
-   "working": 6,
+   "working": 7,
    "maybe": 0,
    "dead": 33
   },
@@ -512,9 +512,9 @@
    "dead": 9
   },
   "KH": {
-   "working": 19,
+   "working": 20,
    "maybe": 0,
-   "dead": 7
+   "dead": 6
   },
   "KN": {
    "working": 3,
@@ -539,17 +539,17 @@
   "KZ": {
    "working": 13,
    "maybe": 26,
-   "dead": 5
+   "dead": 4
   },
   "LA": {
-   "working": 7,
+   "working": 8,
    "maybe": 0,
-   "dead": 2
+   "dead": 1
   },
   "LB": {
-   "working": 25,
+   "working": 22,
    "maybe": 1,
-   "dead": 4
+   "dead": 7
   },
   "LC": {
    "working": 2,
@@ -558,8 +558,8 @@
   },
   "LK": {
    "working": 6,
-   "maybe": 7,
-   "dead": 8
+   "maybe": 6,
+   "dead": 9
   },
   "LT": {
    "working": 11,
@@ -573,8 +573,8 @@
   },
   "LV": {
    "working": 4,
-   "maybe": 2,
-   "dead": 7
+   "maybe": 1,
+   "dead": 8
   },
   "LY": {
    "working": 4,
@@ -592,9 +592,9 @@
    "dead": 0
   },
   "MD": {
-   "working": 19,
+   "working": 18,
    "maybe": 1,
-   "dead": 1
+   "dead": 2
   },
   "ME": {
    "working": 3,
@@ -612,9 +612,9 @@
    "dead": 2
   },
   "MM": {
-   "working": 9,
+   "working": 8,
    "maybe": 1,
-   "dead": 10
+   "dead": 11
   },
   "MN": {
    "working": 43,
@@ -652,14 +652,14 @@
    "dead": 0
   },
   "MX": {
-   "working": 157,
+   "working": 160,
    "maybe": 21,
-   "dead": 43
+   "dead": 40
   },
   "MY": {
-   "working": 5,
+   "working": 6,
    "maybe": 0,
-   "dead": 1
+   "dead": 0
   },
   "MZ": {
    "working": 4,
@@ -707,9 +707,9 @@
    "dead": 6
   },
   "OM": {
-   "working": 5,
+   "working": 4,
    "maybe": 0,
-   "dead": 0
+   "dead": 1
   },
   "PG": {
    "working": 1,
@@ -727,8 +727,8 @@
    "dead": 48
   },
   "PR": {
-   "working": 27,
-   "maybe": 0,
+   "working": 26,
+   "maybe": 1,
    "dead": 3
   },
   "PS": {
@@ -737,19 +737,19 @@
    "dead": 2
   },
   "PY": {
-   "working": 46,
+   "working": 43,
    "maybe": 5,
-   "dead": 18
+   "dead": 21
   },
   "RO": {
-   "working": 161,
-   "maybe": 12,
-   "dead": 28
+   "working": 174,
+   "maybe": 11,
+   "dead": 7
   },
   "RW": {
-   "working": 6,
+   "working": 7,
    "maybe": 0,
-   "dead": 1
+   "dead": 0
   },
   "SD": {
    "working": 3,
@@ -772,9 +772,9 @@
    "dead": 0
   },
   "SN": {
-   "working": 7,
+   "working": 8,
    "maybe": 0,
-   "dead": 8
+   "dead": 7
   },
   "SO": {
    "working": 2,
@@ -812,14 +812,14 @@
    "dead": 0
   },
   "TG": {
-   "working": 3,
-   "maybe": 4,
-   "dead": 4
-  },
-  "TH": {
-   "working": 59,
+   "working": 2,
    "maybe": 4,
    "dead": 5
+  },
+  "TH": {
+   "working": 60,
+   "maybe": 4,
+   "dead": 4
   },
   "TJ": {
    "working": 3,
@@ -837,9 +837,9 @@
    "dead": 0
   },
   "TT": {
-   "working": 7,
+   "working": 6,
    "maybe": 0,
-   "dead": 1
+   "dead": 2
   },
   "TW": {
    "working": 10,
@@ -847,9 +847,9 @@
    "dead": 41
   },
   "TZ": {
-   "working": 4,
+   "working": 2,
    "maybe": 0,
-   "dead": 3
+   "dead": 5
   },
   "UG": {
    "working": 18,
@@ -857,9 +857,9 @@
    "dead": 7
   },
   "VN": {
-   "working": 80,
-   "maybe": 5,
-   "dead": 17
+   "working": 94,
+   "maybe": 2,
+   "dead": 6
   },
   "UY": {
    "working": 8,
@@ -867,9 +867,9 @@
    "dead": 1
   },
   "UZ": {
-   "working": 32,
-   "maybe": 2,
-   "dead": 0
+   "working": 2,
+   "maybe": 5,
+   "dead": 1
   },
   "VA": {
    "working": 1,
@@ -882,9 +882,9 @@
    "dead": 1
   },
   "VE": {
-   "working": 59,
+   "working": 57,
    "maybe": 2,
-   "dead": 20
+   "dead": 22
   },
   "VG": {
    "working": 2,
@@ -897,14 +897,14 @@
    "dead": 1
   },
   "XK": {
-   "working": 7,
+   "working": 6,
    "maybe": 0,
-   "dead": 4
+   "dead": 5
   },
   "YE": {
-   "working": 3,
+   "working": 4,
    "maybe": 0,
-   "dead": 1
+   "dead": 0
   },
   "ZW": {
    "working": 1,
@@ -913,8 +913,8 @@
   }
  },
  "total": {
-  "working": 9227,
-  "maybe": 667,
-  "dead": 1982
+  "working": 9176,
+  "maybe": 696,
+  "dead": 1956
  }
 }
